@@ -1,0 +1,6 @@
+{
+  "name": "Savora",
+  "description": "Artisanal Mediterranean fine dining, seasonal tasting menu, table reservations, and culinary order experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

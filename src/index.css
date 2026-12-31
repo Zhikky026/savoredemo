@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #fdf9f1;
+  --color-surface-bright: #fdf9f1;
+  --color-surface-dim: #dddad2;
+  --color-surface-variant: #e6e2da;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f7f3eb;
+  --color-surface-container: #f1ede6;
+  --color-surface-container-high: #ece8e0;
+  --color-surface-container-highest: #e6e2da;
+
+  --color-background: #fdf9f1;
+  --color-on-background: #1c1c17;
+  --color-on-surface: #1c1c17;
+  --color-on-surface-variant: #58423a;
+
+  --color-primary: #a43800;
+  --color-primary-container: #c54f1a;
+  --color-on-primary: #ffffff;
+  --color-primary-fixed: #ffdbce;
+  --color-on-primary-fixed: #380d00;
+
+  --color-secondary: #705951;
+  --color-secondary-container: #fcdcd1;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #775f57;
+  --color-secondary-fixed: #fcdcd1;
+
+  --color-tertiary: #7b5500;
+  --color-tertiary-container: #9b6b00;
+  --color-tertiary-fixed: #ffdead;
+  --color-tertiary-fixed-dim: #fabc4d;
+  --color-on-tertiary-fixed: #281900;
+
+  --color-inverse-surface: #31302b;
+  --color-inverse-on-surface: #f4f0e8;
+  --color-outline: #8c7168;
+  --color-outline-variant: #dfc0b5;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
